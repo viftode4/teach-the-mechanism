@@ -17,6 +17,12 @@ consenting first-time adult users. **Keep the item, task, photos and manual
 private.** Independent makers and replication evaluators can use the same
 contact routes.
 
+## Try a visit before enrolling anyone
+
+[Run the one-case rehearsal](field/README.md). It uses fictional records
+to check the draw, concealed allocation, blinded scoring and release of
+the key. It works offline with Python 3.9 or later.
+
 ## What happens at a site
 
 1. An outside evaluator checks the available inventory and records a

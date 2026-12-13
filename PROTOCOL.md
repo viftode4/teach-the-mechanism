@@ -26,6 +26,11 @@ Keep the official instructions and host score out of the production bundle. The 
 
 ## Run and score
 
+The [one-site field procedure](field/README.md) implements a concealed
+random order within a site and mechanism, a separate scorer sheet, and
+a witnessed score lock. Use a fresh allocation for each site and case.
+Rehearse the custody handoff before enrolling anyone.
+
 Enroll adults who opt in and have never performed the task on this product. Assign each learner to one arm using a concealed random sequence blocked by site and mechanism, with the three arms equally allocated. Give each learner a single assigned instruction and the same neutral prompt, starting state and access to the assigned material. The facilitator resets the object and gives no coaching. Start the task clock when the learner may first touch the object. Stop at success, abandonment, the time limit, or the predefined stop condition.
 
 Record a random participant ID, site and case codes, start state confirmed, first move code, endpoint code, seconds, wrong move count, and any reason for abandonment or interruption. Maintain the allocation key apart from the outcome sheet. Ideally, a scorer observes only the attempt or a consented, hands-only recording with treatment material out of frame. Keep the anonymized result and record exclusions and missing data before revealing assignments.

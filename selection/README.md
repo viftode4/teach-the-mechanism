@@ -1,10 +1,15 @@
 # Held-out mechanism selection
 
-The public protocol at commit `2269aa6ec0ae93c031248faea85f16f26cc0683b`
-records who chose a case and when. A host can use this intake to show
-the full candidate list and how a case was picked before either maker
-saw the item or its instructions. The selected case then goes into
-the existing host case sheet. [Public protocol](https://github.com/viftode4/teach-the-mechanism/blob/2269aa6ec0ae93c031248faea85f16f26cc0683b/PROTOCOL.md)
+The [current protocol](../PROTOCOL.md) records who chose a case and when.
+Use this intake to show the full candidate list and how a case was picked
+before either maker saw the item. For a first visit, draw one case. A
+single eligible case has no reserve. Record why the inventory contained
+only that case. The evaluator still reviews eligibility and scope.
+
+For a fictional run from selection through blinded scoring, use the
+[one-case rehearsal](../field/README.md). For real records, follow the
+steps below. An independent evaluator must review the selection before
+a case enters the held-out series.
 
 ## Host and evaluator
 
@@ -26,7 +31,7 @@ the existing host case sheet. [Public protocol](https://github.com/viftode4/teac
 
    ```sh
    python3 draw.py freeze PRIVATE_DIR/inventory.csv PRIVATE_DIR/frame.json --frame-id site01-a \
-     --cohort primary --scope "Site 01 loan inventory export and scheduled cases for January" --count 10
+     --cohort primary --scope "Site 01 loan inventory export and scheduled cases for January" --count 1
    ```
 
 4. After the commitment, the evaluator generates 32 random bytes once,
@@ -38,7 +43,13 @@ the existing host case sheet. [Public protocol](https://github.com/viftode4/teac
    python3 draw.py draw PRIVATE_DIR/frame.json FRAME_SHA256 ENTROPY_HEX PRIVATE_DIR/draw.json
    ```
 
-5. File the result before giving either maker the two matching
+5. The evaluator records the SHA-256 of the resulting draw.json independently. Run the command below on the witnessed receipt.
+
+   ```sh
+   python3 -c 'import hashlib, pathlib, sys; print(hashlib.sha256(pathlib.Path(sys.argv[1]).read_bytes()).hexdigest())' PRIVATE_DIR/draw.json
+   ```
+
+   File the result before giving either maker the two matching
    demonstration clips. Keep the entire ranked reserve order private.
    If a selected case becomes unavailable before input release, the
    evaluator records the cause and evidence and moves to the next
@@ -54,7 +65,7 @@ and reproduces the order. The outside audit establishes whether the
 inventory was complete, eligibility was honestly coded, and the seed
 arrived after commitment.
 
-## Run a private practice draw
+## Files and requirements
 
 Use Python 3.9 or later from this directory. Copy
 [inventory-template.csv](inventory-template.csv) into a private folder.
