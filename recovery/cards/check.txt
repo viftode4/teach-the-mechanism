@@ -1,0 +1,27 @@
+early issued=216 repair=2 unique=0 cabin=0 removed=13/2 retained=181/3 correct_without=28
+risk issued=216 repair=49/6 unique=11/3 cabin=4 removed=19/2 retained=217/6 correct_without=45/2
+transfer issued=216 repair=19/2 unique=9/2 cabin=6 removed=6 retained=65/2 correct_without=55/3
+supported issued=697/6 repair=17/2 unique=7/2 cabin=6 removed=11/2 retained=61/6 correct_without=5
+twice issued=199/3 repair=6 unique=2 cabin=6 removed=3 retained=1/2 correct_without=2
+thrice issued=178/3 repair=6 unique=2 cabin=6 removed=2 retained=0 correct_without=2
+veto issued=69/2 repair=1 unique=1 cabin=0 removed=0 retained=2 correct_without=11/2
+fixed issued=154/3 repair=7 unique=3 cabin=7 removed=2 retained=0 correct_without=2
+Same cabin rule across all recordings regardless of available demonstration
+Counter({'unseen': 216, 'prior_or_tied': 60, 'correct_without': 19, 'repair': 12, 'target_only': 10, 'retained': 7, 'removed': 3, 'other': 1})
+nusar-2021_action_both_9011-b08c_9011_user_id_2021-02-01_154736.csv
+nusar-2021_action_both_9026-c06e_9026_user_id_2021-02-03_170116.csv
+nusar-2021_action_both_9031-a13_9031_user_id_2021-02-23_160001.csv
+nusar-2021_action_both_9033-c06a_9033_user_id_2021-02-18_144743.csv
+nusar-2021_action_both_9041-c14b_9041_user_id_2021-02-05_104936.csv
+nusar-2021_action_both_9054-c06a_9054_user_id_2021-02-08_150948.csv
+nusar-2021_action_both_9055-c06e_9055_user_id_2021-02-09_100939.csv
+['9011', 'b08c'] [('9036', False, False)]
+['9026', 'c06e'] [('9055', False, False), ('9055', False, True)]
+['9031', 'a13'] [('9076', False, True)]
+['9033', 'c06a'] [('9054', False, False), ('9076', False, True)]
+['9041', 'c14b'] [('9012', False, False)]
+['9054', 'c06a'] [('9033', True, False), ('9076', False, True)]
+['9055', 'c06e'] [('9026', True, False)]
+whole eligible=216 issued=154/3 repair=7 removed=2 retained=0 correct_without=2
+through_base eligible=231 issued=123/2 repair=9 removed=2 retained=0 correct_without=4
+projected eligible=321 issued=317/4 repair=11 removed=3 retained=5/2 correct_without=4

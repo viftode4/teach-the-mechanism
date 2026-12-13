@@ -1,0 +1,15 @@
+first errors, repairs, unique repair 90 46 36
+all veto 321 784 {'conflict': 1.833, 'correct_without': 5.617, 'other': 1.0, 'prior_or_tied': 32.783, 'repair': 1.833, 'silent': 275.133, 'target_only': 1.0, 'unseen': 1.8}
+all twice 321 784 {'conflict': 8.5, 'correct_without': 4.0, 'other': 0.5, 'prior_or_tied': 69.083, 'repair': 10.5, 'silent': 216.75, 'target_only': 8.0, 'unseen': 3.667}
+all thrice 321 784 {'conflict': 6.0, 'correct_without': 3.5, 'prior_or_tied': 57.25, 'repair': 10.0, 'silent': 234.25, 'target_only': 8.0, 'unseen': 2.0}
+all early 321 784 {'conflict': 87.783, 'correct_without': 40.667, 'other': 8.867, 'prior_or_tied': 145.583, 'repair': 2.0, 'target_only': 0.5, 'unseen': 35.6}
+all risk 321 784 {'conflict': 71.617, 'correct_without': 32.167, 'other': 5.0, 'prior_or_tied': 160.667, 'repair': 12.067, 'target_only': 13.15, 'unseen': 26.333}
+all transfer 321 784 {'conflict': 57.667, 'correct_without': 30.5, 'other': 4.333, 'prior_or_tied': 180.167, 'repair': 13.5, 'target_only': 9.833, 'unseen': 25.0}
+all supported 321 784 {'conflict': 24.333, 'correct_without': 10.167, 'other': 2.333, 'prior_or_tied': 116.5, 'repair': 13.167, 'silent': 130.667, 'target_only': 9.5, 'unseen': 14.333}
+clean veto 216 330 {'conflict': 2.0, 'correct_without': 5.5, 'other': 1.0, 'prior_or_tied': 23.5, 'repair': 1.0, 'silent': 181.5, 'target_only': 1.0, 'unseen': 0.5}
+clean twice 216 330 {'conflict': 3.5, 'correct_without': 2.0, 'other': 0.5, 'prior_or_tied': 48.333, 'repair': 6.0, 'silent': 149.667, 'target_only': 6.0}
+clean thrice 216 330 {'conflict': 2.0, 'correct_without': 2.0, 'prior_or_tied': 43.333, 'repair': 6.0, 'silent': 156.667, 'target_only': 6.0}
+clean early 216 330 {'conflict': 66.833, 'correct_without': 28.0, 'other': 6.0, 'prior_or_tied': 91.333, 'repair': 2.0, 'unseen': 21.833}
+clean risk 216 330 {'conflict': 45.667, 'correct_without': 22.5, 'other': 3.0, 'prior_or_tied': 112.167, 'repair': 8.167, 'target_only': 10.333, 'unseen': 14.167}
+clean transfer 216 330 {'conflict': 38.5, 'correct_without': 18.333, 'other': 4.0, 'prior_or_tied': 125.833, 'repair': 9.5, 'target_only': 7.0, 'unseen': 12.833}
+clean supported 216 330 {'conflict': 15.667, 'correct_without': 5.0, 'other': 1.5, 'prior_or_tied': 75.0, 'repair': 8.5, 'silent': 99.833, 'target_only': 7.0, 'unseen': 3.5}
