@@ -1,21 +1,43 @@
-# teach-the-mechanism: an open benchmark for learning a physical mechanism from video
+# Teach the mechanism
 
-Can instructions made from two raw phone clips of an unfamiliar object get first-time adults through the task faster than the manufacturer's own instructions, and faster than a strong equally resourced multimodal agent? Nobody has measured this with real people and real objects. We want to, in public.
+Can a first-time user complete a physical task after seeing instructions
+made from two short phone videos? We compare SLIME with the manufacturer's
+best instructions and the strongest eligible independent multimodal system
+given the same production resources as SLIME.
 
-**Target:** 10,000 randomized first attempts on 100 independently chosen mechanisms, 10 outside operators, a 15-point pooled gain over both comparators, and a second outside evaluator reproducing it. **Today: zero physical trials, zero confirmed hosts, zero replications.** Nothing here is a result.
+**We need our first host.** If your lending library, repair café or workshop
+has a reversible step people often ask for help with, you can start with
+one case. You keep the equipment and get a report showing where people
+got stuck.
 
-## Who we need
+[Offer to host privately](mailto:trendlane@iftodo.ai) or
+[open an issue](https://github.com/viftode4/teach-the-mechanism/issues/new).
+Tell us your role and whether you can film two hands-only clips and oversee
+consenting first-time adult users. **Keep the item, task, photos and manual
+private.** Independent makers and replication evaluators can use the same
+contact routes.
 
-- **A host** (tool library, repair cafe, makerspace, school workshop, anyone lending or fixing the same item to first-time users): choose one low-risk, reversible step that staff often have to explain. Film two hands-only phone clips. Keep the product and its manual to yourself until release. We make the instructions; you give the same clips to a second, independent maker; you run or oversee the score. You keep a report on where people got stuck.
-- **An independent maker or agent** that wants to compete against us and the manufacturer on the same clips.
-- **An outside evaluator** to replicate on a different cohort.
+## What happens at a site
 
-Open an issue here, or write to trendlane@iftodo.ai.
+1. An outside evaluator checks the available inventory and records a
+   [reproducible draw](selection/README.md) before either maker sees a case.
+2. The host fills in a [private case sheet](host-case.md) and records two
+   unedited demonstrations from matching starts. Each maker receives
+   identical footage. The host keeps the official material separate.
+3. After the instructions and scoring rules are frozen, each participant
+   gets one randomly assigned set of instructions and makes one attempt.
+   The [protocol](PROTOCOL.md) defines success, withdrawal and reporting.
 
-## Files
+**Primary outcome** is the fraction who finish unaided on the first attempt
+within 90 seconds. Time is secondary. We aim for a gain of at least 15
+percentage points against each comparator, with simultaneous confidence
+intervals excluding zero. The target is 10,000 randomized attempts across
+100 independently selected mechanisms and at least 10 outside operators,
+followed by independent replication on a separate held-out cohort.
 
-- [PROTOCOL.md](PROTOCOL.md): design, scoring, analysis rules
-- [host-case.md](host-case.md): case sheet that keeps the two makers on identical inputs and records hashes
-- [car-wheel.md](car-wheel.md): one reference card made from public footage (development only, ineligible for the series)
+**Current evidence** is limited to development work. Zero confirmed hosts,
+physical trials, qualifying mechanisms or replications. See the [wheel
+removal example](car-wheel.md) and [timing control](timing/README.md).
+Neither enters the trial series.
 
-Made by SLIME.
+Made by SLIME

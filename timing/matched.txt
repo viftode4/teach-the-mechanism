@@ -1,0 +1,24 @@
+interior only False 3251
+seq pair 178 mixed strata 244 errors 259 correct
+prev wins ties losses 59 217 116 equal-stratum concordance 0.3709
+future wins ties losses 185 182 25 equal-stratum concordance 0.7286
+error first True 165 157 15
+error first False 20 25 10
+toy pair rank 143 mixed strata 178 errors 295 correct
+prev wins ties losses 25 305 39 equal-stratum concordance 0.5036
+future wins ties losses 194 151 24 equal-stratum concordance 0.742
+toy pair rank prev 124 mixed strata 157 errors 243 correct
+prev wins ties losses 0 305 0 equal-stratum concordance 0.5
+future wins ties losses 164 123 18 equal-stratum concordance 0.747
+interior only True 2598
+seq pair 157 mixed strata 218 errors 230 correct
+prev wins ties losses 51 188 105 equal-stratum concordance 0.379
+future wins ties losses 163 157 24 equal-stratum concordance 0.7309
+error first True 146 135 15
+error first False 17 22 9
+toy pair rank 129 mixed strata 160 errors 237 correct
+prev wins ties losses 21 238 38 equal-stratum concordance 0.4911
+future wins ties losses 160 115 22 equal-stratum concordance 0.7456
+toy pair rank prev 109 mixed strata 138 errors 188 correct
+prev wins ties losses 0 238 0 equal-stratum concordance 0.5
+future wins ties losses 132 90 16 equal-stratum concordance 0.756
