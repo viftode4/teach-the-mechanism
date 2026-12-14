@@ -1,0 +1,22 @@
+fixed rule by variant
+  a14 {'issued': 6, 'target_only': 1, 'prior_or_tied': 3, 'repair': 2}
+  b03a {'issued': 3, 'prior_or_tied': 3}
+  c01a {'issued': 3, 'prior_or_tied': 2, 'removed': 1}
+  c01b {'no_donor': 1, 'issued': 1, 'target_only': 1}
+  c01c {'issued': 3, 'prior_or_tied': 2, 'no_donor': 1, 'repair': 1}
+  c01d {'issued': 3, 'prior_or_tied': 2, 'no_donor': 1, 'correct_without': 1}
+  c08a {'issued': 4, 'prior_or_tied': 3, 'removed': 1}
+  c08c {'issued': 6, 'prior_or_tied': 6}
+  c09a {'issued': 4, 'prior_or_tied': 2, 'repair': 2}
+  c09b {'issued': 6, 'target_only': 2, 'prior_or_tied': 4}
+  c09c {'issued': 3, 'target_only': 1, 'no_donor': 2, 'prior_or_tied': 2}
+  c10b {'issued': 4, 'prior_or_tied': 3, 'no_donor': 1, 'target_only': 1}
+  c12d {'issued': 3, 'repair': 2, 'target_only': 1, 'no_donor': 1}
+  c14a {'issued': 5, 'prior_or_tied': 4, 'correct_without': 1}
+  TOTAL {'no_donor': 274, 'issued': 54, 'target_only': 7, 'prior_or_tied': 36, 'repair': 7, 'removed': 2, 'correct_without': 2}
+LOAO per-variant rule (needs another actor repair in variant)
+  a14 {'issued': 6, 'target_only': 1, 'prior_or_tied': 3, 'repair': 2}
+  c01c {'issued': 2, 'prior_or_tied': 2, 'no_donor': 1, 'silent': 1}
+  c09a {'issued': 4, 'prior_or_tied': 2, 'repair': 2}
+  c12d {'issued': 3, 'repair': 2, 'target_only': 1, 'no_donor': 1}
+  TOTAL {'silent': 301, 'issued': 15, 'target_only': 2, 'prior_or_tied': 7, 'repair': 6, 'no_donor': 12}

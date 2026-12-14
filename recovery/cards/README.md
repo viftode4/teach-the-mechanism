@@ -82,3 +82,7 @@ no gated cabin-first card is issued: five have no clean donor, two have donors
 showing the target's own base-first order. The light/sound-module split between
 c06a recordings exists but does not rescue a cabin-first rule. Script:
 gate_count.py (reads cards.py and check.py).
+
+## Per variant, leave-one-actor-out (byvariant.py, 14 Dec)
+Fixed cabin-first rule per toy variant (clean other-actor donors only): 54 issued, 7 repair, 2 removed, 0 retained-reverse issued; 274 targets have no clean cabin-first donor.
+Leave-one-actor-out per-variant rule (issue only where another actor's recording in that variant repaired with this pair): 15 issued, 6 repair, 0 harmful, 301 silent. Only four variants (a14, c09a, c12d, c01c) ever qualify; c01c's repair is lost because only that actor repaired there. The pair itself was picked after seeing repairs, so this is a post hoc lookup per variant, not a part-name rule. Annotation evidence only, no physical trial.
