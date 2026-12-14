@@ -1,0 +1,10 @@
+name: Dispute or extend the baseline
+description: Challenge a number in recovery/baseline or recovery/cards
+labels: [baseline]
+body:
+  - type: textarea
+    id: claim
+    attributes: {label: Which number or claim, description: "e.g. 38 of 101 earliest recordings mistake-free"}
+  - type: textarea
+    id: why
+    attributes: {label: Why it is wrong or how to test it better}

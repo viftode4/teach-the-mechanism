@@ -1,0 +1,16 @@
+name: Trial report
+description: Report a first-attempt trial of one instruction card (any outcome, including failure)
+labels: [trial-report]
+body:
+  - type: input
+    id: card
+    attributes: {label: Card or mechanism, description: "e.g. recovery card id or car-wheel"}
+  - type: dropdown
+    id: arm
+    attributes: {label: Arm, options: [our card, manufacturer manual, no instructions, other]}
+  - type: input
+    id: n
+    attributes: {label: "Adults tried / completed on first unaided attempt", placeholder: "e.g. 5 / 3"}
+  - type: textarea
+    id: failure
+    attributes: {label: Where people failed (step, what happened)}
