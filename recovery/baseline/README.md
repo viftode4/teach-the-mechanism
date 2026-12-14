@@ -1,0 +1,2 @@
+# Unaided baseline from annotations (not a test of our cards)
+Earliest recording per toy variant, no instructions given in Assembly101: 38 of 101 (38%) mistake-free; later recordings of the same variant 40/94, 32/74, 28/59 (about 43%, 43%, 47%). Person identity is not in the filenames, so "first attempt" means first recording of that toy variant, not first exposure of a person; treat as a caveated number. Little visible learning across recordings. `python3 -I firstrate.py <official/annots>` reproduces it. Idea from bin/think 14 Dec (unverified claims in it not used).

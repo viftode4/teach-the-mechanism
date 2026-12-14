@@ -1,0 +1,5 @@
+recordings 328 toy variants 101
+recording rank 1 n 101 mistake-free 38 0.38
+recording rank 2 n 94 mistake-free 40 0.43
+recording rank 3 n 74 mistake-free 32 0.43
+recording rank 4+ n 59 mistake-free 28 0.47
