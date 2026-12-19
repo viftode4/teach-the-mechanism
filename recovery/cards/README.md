@@ -29,6 +29,31 @@ attribution in ../README.md and ../official, Assembly101 mistake detection
 6f3a953267ffb86cdeabf6751af05a75a011a4f8, Sener et al. and Ding et al.,
 CC BY-NC 4.0. Derived analysis and group assignments by SLIME. Research only.
 
+## Rebuild the inputs
+
+The repo does not contain the dataset or scores.csv. Both are rebuilt from the
+public Assembly101 mistake-detection annotations (CC BY-NC 4.0, not
+redistributed here). Needs curl, sha256sum and uv. From recovery/ run:
+
+    ./fetch.sh
+
+It downloads the annotation CSVs from the pinned commit
+6f3a953267ffb86cdeabf6751af05a75a011a4f8 into recovery/official/annots/,
+checks each against recovery/SHA256SUMS (stops on any mismatch, never
+overwrites a differing file), then runs before.py to write recovery/scores.csv.
+That last step is:
+
+    OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 uv run --no-project --python 3.13 --with scikit-learn==1.7.2 python before.py
+
+Then replay from recovery/cards/ (cards.py reads ../scores.csv and
+../official/annots relative to the current directory):
+
+    python3 -I cards.py | diff results.txt -
+    python3 check.py | diff check.txt -
+
+Use -I for cards.py only. check.py imports cards.py from its own directory,
+which -I would remove from the path. Both diffs should print nothing.
+
 ## Test
 
 Choose one instruction A before B at setup, without seeing the target actions.
